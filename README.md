@@ -1,110 +1,87 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ethanpereira3</sub></p>
-<h1>Ethan Pereira</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Building at Advanced Fluro</sub></p>
-<p><a href="https://github.com/ethanpereira3">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/279931621?u=0e1d83da0a63b688876bae4f27e8d6bb0ce8268d&amp;v=4" width="180" alt="Ethan Pereira GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="hero.svg" alt="Ethan Pereira, full-stack developer and technical director building at Advanced Fluro. A code window lists his role, focus areas (full-stack, ERP, automation) and stack (Python, TypeScript, Go)." width="100%">
+
+<br>
+
+**[Portfolio](https://ethanpereira3.github.io/personal-site/)** &nbsp;·&nbsp; Full-stack development &nbsp;·&nbsp; Systems and infrastructure &nbsp;·&nbsp; Automation
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+<img src="divider.svg" alt="" width="100%">
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>1 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,724 contributions · 120 active days</p></td>
-</tr>
-</table>
+## About
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+I'm a full-stack developer and technical director currently building software for Advanced Fluro. I take products from first idea to production and keep them running: web applications, APIs, business systems, automation and the infrastructure underneath. I care about software that is simple to operate, easy to change and accessible to the people who use it.
 
-<h2>Proof at a glance</h2>
+## What I do
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,724</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<img src="areas.svg" alt="Six areas of work: backend and APIs, web applications, ERP and data, automation and AI, infrastructure, and products and SaaS." width="100%">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Ethan Pereira GitHub proof metrics" />
-</picture>
-</p>
+<img src="divider.svg" alt="" width="100%">
 
-<h2>Selected work</h2>
+## Work
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&repos=ethanpereira3%2Fpersonal-site&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&repos=ethanpereira3%2Fpersonal-site&v=recruiter-projects-1&mode=dark" width="100%" alt="Ethan Pereira selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/EthanPereira3/personal-site">personal-site</a></h3>
-<p>A selected public project.</p>
-<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/EthanPereira3/personal-site">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+<img src="work.svg" alt="Terminal listing work categories: platforms, business systems, web, automation, infrastructure, products." width="100%">
 
-<table width="100%">
-<tr>
+### Platforms and bots
 
-</tr>
-</table>
+- **Community-management platform.** A multi-service system with a bot, an API, a web dashboard and a desktop companion app, used by hundreds of online communities.
+- **Support and moderation bots.** Customised support-ticket tooling, moderation features and roster bots for gaming organisations.
+- **Developer tooling.** A published API wrapper package and integrations with third-party community-management services.
 
-<h2>Technical toolkit</h2>
+### Business systems
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Ethan Pereira technology stack" />
-</picture>
-</p>
+- **Legacy ERP modernisation.** A long-running ERP rebuilt as a modern web application on a relational database.
+- **Shop-floor operations system.** Process capture, tracking and reporting for a manufacturing plant.
+- **ERP deployments and migrations.** Open-source ERP stood up for multiple businesses, with data migrated from older systems and reconciled.
+- **Multi-tenant ERP.** An ERP product designed for small and medium businesses.
+- **Single sign-on.** One login across internal tools.
 
-<table width="100%">
-<tr>
-<td width="50%" align="center"><strong>HTML</strong><br /><sub>58% of public code</sub></td>
-<td width="50%" align="center"><strong>CSS</strong><br /><sub>42% of public code</sub></td>
-</tr>
-</table>
+### Web and commerce
 
-<h2>Consistency signal</h2>
+- **Manufacturer website.** A multilingual site with a content system, search optimisation, structured data and analytics.
+- **Regional market site.** A dedicated site and enquiry flow for the Australian market.
+- **Interactive product configurator.** Sizing rules and engineering data turned into a guided tool.
+- **Online payments.** A hosted checkout built on a payment gateway.
+- **Content pipeline.** Automated research, drafting and reporting for a blog.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ethanpereira3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F279931621%3Fu%3D0e1d83da0a63b688876bae4f27e8d6bb0ce8268d%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Ethan Pereira contribution activity" />
-</picture>
-</p>
+### Automation and communications
 
-<hr />
+- **Customer messaging platform.** Shared chat inbox with an AI assistant for support.
+- **Email marketing.** Campaign tooling built into the messaging platform.
+- **Lead capture.** Enquiries from B2B marketplaces answered automatically and routed to the team.
+- **Self-hosted email.** A mail server, webmail and inbox-management tooling.
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/ethanpereira3">GitHub</a></td>
-</tr>
-</table>
+### Infrastructure and security
 
-<p align="center"><sub>Ethan Pereira · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+- **Self-hosted platform.** Containerised services behind a reverse proxy with TLS, automated backups to object storage, file-integrity monitoring and a hardened firewall.
+- **Identity and files.** A central identity provider plus private file sharing and document editing.
+
+### Products
+
+- **Email-sending SaaS.** A subscription product for sending email through existing mailboxes.
+- **GCSE revision platform.** A free study resource for students.
+- **Personal portfolio.** This profile and [my site](https://ethanpereira3.github.io/personal-site/).
+
+<img src="divider.svg" alt="" width="100%">
+
+## Stack
+
+<img src="stack.svg" alt="Tech stack. Languages: Python, TypeScript, JavaScript, Go, SQL. Frontend: React, SvelteKit, Next.js, Vite, Tauri. Backend: FastAPI, Django, Node.js, Fiber, tRPC. Data: PostgreSQL, MySQL, MongoDB, SQLite, Prisma. Infrastructure: Docker, Swarm, Traefik, Cloudflare, Linux, CI/CD." width="100%">
+
+## How I work
+
+<img src="flow.svg" alt="How I work in five steps: discover, design, build, ship, operate." width="100%">
+
+<img src="divider.svg" alt="" width="100%">
+
+## Get in touch
+
+<a href="https://ethanpereira3.github.io/personal-site/"><img src="contact.svg" alt="Terminal: who am I, Ethan Pereira, full-stack developer. Open ethanpereira3.github.io/personal-site." width="100%"></a>
+
+<br>
+
+<div align="center">
+<sub>Ethan Pereira &nbsp;·&nbsp; Full-stack developer &nbsp;·&nbsp; Building at Advanced Fluro</sub>
+</div>
