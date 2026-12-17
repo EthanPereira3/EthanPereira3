@@ -1,28 +1,41 @@
 <div align="center">
 
-<img src="hero.svg" alt="Ethan Pereira, full-stack developer and technical director building at Advanced Fluro. A code window lists his role, focus areas (full-stack, ERP, automation) and stack (Python, TypeScript, Go)." width="100%">
+<img src="bp-hero.svg" alt="Ethan Pereira, full-stack developer. An engineering-drawing style sheet: business software end to end, AI where it earns its place. A system diagram shows UI, API, data and infrastructure, with an AI component attached to the API. The title block reads: drawn by Ethan Pereira, discipline full-stack and AI." width="100%">
 
 <br>
 
-**[Portfolio](https://ethanpereira3.github.io/personal-site/)** &nbsp;·&nbsp; Full-stack development &nbsp;·&nbsp; Systems and infrastructure &nbsp;·&nbsp; Automation
+**[Portfolio](https://ethanpereira3.github.io/personal-site/)** &nbsp;·&nbsp; Full-stack &nbsp;·&nbsp; AI and automation &nbsp;·&nbsp; Building at Advanced Fluro
 
 </div>
 
-<img src="divider.svg" alt="" width="100%">
+<img src="bp-divider.svg" alt="" width="100%">
 
 ## About
 
-I'm a full-stack developer and technical director currently building software for Advanced Fluro. I take products from first idea to production and keep them running: web applications, APIs, business systems, automation and the infrastructure underneath. I care about software that is simple to operate, easy to change and accessible to the people who use it.
+I'm a full-stack developer at Advanced Fluro. I build business software that people rely on every day: an ERP rebuilt from a legacy system, a production-floor tool, a customer-facing website, messaging and lead automation. I handle the whole stack, from the interface to the server it runs on, and I stay on to operate what I ship.
+
+A growing part of that work is AI. I add assistants, research pipelines and triage to real products, and I use coding agents to build faster. I read and test what they write before it ships.
 
 ## What I do
 
-<img src="areas.svg" alt="Six areas of work: backend and APIs, web applications, ERP and data, automation and AI, infrastructure, and products and SaaS." width="100%">
+<img src="bp-areas.svg" alt="Six areas of work: A backend and APIs; B web applications; C ERP and data; D AI and agents; E automation; F infrastructure." width="100%">
 
-<img src="divider.svg" alt="" width="100%">
+<img src="bp-divider.svg" alt="" width="100%">
+
+## AI work
+
+<img src="bp-ai.svg" alt="How AI fits into the systems I build: a request goes to a language model, which uses tools and business data, a human reviews the output, and the result is delivered. Feedback from results returns to the start." width="100%">
+
+- **Support assistant.** An AI assistant that answers customer chats alongside the human team, with a clean hand-off to a person.
+- **Content pipeline.** Automated research, drafting and reporting for a business blog, driven by search data.
+- **Inbox triage.** AI-assisted email handling that sorts, summarises and drafts replies.
+- **Agent-assisted development.** Building and maintaining production systems with coding agents, with tests and review as the guard rails.
+
+I treat AI as one more component of the system. It gets clear inputs, the right tools and a reviewer, and it has to earn its place.
 
 ## Work
 
-<img src="work.svg" alt="Terminal listing work categories: platforms, business systems, web, automation, infrastructure, products." width="100%">
+<img src="bp-work.svg" alt="Drawing index of work categories: platforms and bots, business systems, web and commerce, AI and automation, infrastructure and security, products." width="100%">
 
 ### Platforms and bots
 
@@ -36,7 +49,6 @@ I'm a full-stack developer and technical director currently building software fo
 - **Shop-floor operations system.** Process capture, tracking and reporting for a manufacturing plant.
 - **ERP deployments and migrations.** Open-source ERP stood up for multiple businesses, with data migrated from older systems and reconciled.
 - **Multi-tenant ERP.** An ERP product designed for small and medium businesses.
-- **Single sign-on.** One login across internal tools.
 
 ### Web and commerce
 
@@ -44,44 +56,37 @@ I'm a full-stack developer and technical director currently building software fo
 - **Regional market site.** A dedicated site and enquiry flow for the Australian market.
 - **Interactive product configurator.** Sizing rules and engineering data turned into a guided tool.
 - **Online payments.** A hosted checkout built on a payment gateway.
+
+### AI and automation
+
+- **Customer messaging platform.** A shared chat inbox with an AI assistant for support.
 - **Content pipeline.** Automated research, drafting and reporting for a blog.
-
-### Automation and communications
-
-- **Customer messaging platform.** Shared chat inbox with an AI assistant for support.
 - **Email marketing.** Campaign tooling built into the messaging platform.
 - **Lead capture.** Enquiries from B2B marketplaces answered automatically and routed to the team.
-- **Self-hosted email.** A mail server, webmail and inbox-management tooling.
+- **Inbox management.** Self-hosted email with AI-assisted triage.
 
 ### Infrastructure and security
 
 - **Self-hosted platform.** Containerised services behind a reverse proxy with TLS, automated backups to object storage, file-integrity monitoring and a hardened firewall.
-- **Identity and files.** A central identity provider plus private file sharing and document editing.
+- **Identity and files.** A central identity provider with single sign-on, plus private file sharing and document editing.
 
 ### Products
 
 - **Email-sending SaaS.** A subscription product for sending email through existing mailboxes.
 - **GCSE revision platform.** A free study resource for students.
-- **Personal portfolio.** This profile and [my site](https://ethanpereira3.github.io/personal-site/).
 
-<img src="divider.svg" alt="" width="100%">
+<img src="bp-divider.svg" alt="" width="100%">
 
 ## Stack
 
-<img src="stack.svg" alt="Tech stack. Languages: Python, TypeScript, JavaScript, Go, SQL. Frontend: React, SvelteKit, Next.js, Vite, Tauri. Backend: FastAPI, Django, Node.js, Fiber, tRPC. Data: PostgreSQL, MySQL, MongoDB, SQLite, Prisma. Infrastructure: Docker, Swarm, Traefik, Cloudflare, Linux, CI/CD." width="100%">
+<img src="bp-stack.svg" alt="Schedule of tools. Languages: Python, TypeScript, JavaScript, Go, SQL. Frontend: React, SvelteKit, Next.js, Vite, Tauri. Backend: FastAPI, Django, Node.js, Fiber, tRPC. Data: PostgreSQL, MySQL, MongoDB, SQLite, Prisma. AI: LLM APIs, prompt and tool design, coding agents. Infrastructure: Docker, Swarm, Traefik, Cloudflare, Linux, CI/CD." width="100%">
 
 ## How I work
 
-<img src="flow.svg" alt="How I work in five steps: discover, design, build, ship, operate." width="100%">
+<img src="bp-process.svg" alt="How I work, in five stages: brief, draft, build, release, maintain." width="100%">
 
-<img src="divider.svg" alt="" width="100%">
+<img src="bp-divider.svg" alt="" width="100%">
 
 ## Get in touch
 
-<a href="https://ethanpereira3.github.io/personal-site/"><img src="contact.svg" alt="Terminal: who am I, Ethan Pereira, full-stack developer. Open ethanpereira3.github.io/personal-site." width="100%"></a>
-
-<br>
-
-<div align="center">
-<sub>Ethan Pereira &nbsp;·&nbsp; Full-stack developer &nbsp;·&nbsp; Building at Advanced Fluro</sub>
-</div>
+<a href="https://ethanpereira3.github.io/personal-site/"><img src="bp-contact.svg" alt="Contact block. Portfolio: ethanpereira3.github.io/personal-site. Code: github.com/EthanPereira3. Role: full-stack developer at Advanced Fluro." width="100%"></a>
