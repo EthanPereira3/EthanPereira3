@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bp-hero.svg" alt="Ethan Pereira, full-stack developer. An engineering-drawing style sheet: business software end to end, AI where it earns its place. A system diagram shows UI, API, data and infrastructure, with an AI component attached to the API. The title block reads: drawn by Ethan Pereira, discipline full-stack and AI." width="100%">
+<img src="bp2-hero.svg" alt="Ethan Pereira, full-stack developer. An engineering-drawing style sheet: business software end to end, AI where it earns its place. A system diagram shows UI, API, data and infrastructure, with an AI component attached to the API. The title block reads: drawn by Ethan Pereira, discipline full-stack and AI." width="100%">
 
 <br>
 
@@ -8,7 +8,7 @@
 
 </div>
 
-<img src="bp-divider.svg" alt="" width="100%">
+<img src="bp2-divider.svg" alt="" width="100%">
 
 ## About
 
@@ -18,13 +18,13 @@ A growing part of that work is AI. I add assistants, research pipelines and tria
 
 ## What I do
 
-<img src="bp-areas.svg" alt="Six areas of work: A backend and APIs; B web applications; C ERP and data; D AI and agents; E automation; F infrastructure." width="100%">
+<img src="bp2-areas.svg" alt="Six areas of work: A backend and APIs; B web applications; C ERP and data; D AI and agents; E automation; F infrastructure." width="100%">
 
-<img src="bp-divider.svg" alt="" width="100%">
+<img src="bp2-divider.svg" alt="" width="100%">
 
 ## AI work
 
-<img src="bp-ai.svg" alt="How AI fits into the systems I build: a request goes to a language model, which uses tools and business data, a human reviews the output, and the result is delivered. Feedback from results returns to the start." width="100%">
+<img src="bp2-ai.svg" alt="How AI fits into the systems I build: a request goes to a language model, which uses tools and business data, a human reviews the output, and the result is delivered. Feedback from results returns to the start." width="100%">
 
 - **Support assistant.** An AI assistant that answers customer chats alongside the human team, with a clean hand-off to a person.
 - **Content pipeline.** Automated research, drafting and reporting for a business blog, driven by search data.
@@ -35,7 +35,7 @@ I treat AI as one more component of the system. It gets clear inputs, the right 
 
 ## Work
 
-<img src="bp-work.svg" alt="Drawing index of work categories: platforms and bots, business systems, web and commerce, AI and automation, infrastructure and security, products." width="100%">
+<img src="bp2-work.svg" alt="Drawing index of work categories: platforms and bots, business systems, web and commerce, AI and automation, infrastructure and security, products." width="100%">
 
 ### Platforms and bots
 
@@ -75,18 +75,18 @@ I treat AI as one more component of the system. It gets clear inputs, the right 
 - **Email-sending SaaS.** A subscription product for sending email through existing mailboxes.
 - **GCSE revision platform.** A free study resource for students.
 
-<img src="bp-divider.svg" alt="" width="100%">
+<img src="bp2-divider.svg" alt="" width="100%">
 
 ## Stack
 
-<img src="bp-stack.svg" alt="Schedule of tools. Languages: Python, TypeScript, JavaScript, Go, SQL. Frontend: React, SvelteKit, Next.js, Vite, Tauri. Backend: FastAPI, Django, Node.js, Fiber, tRPC. Data: PostgreSQL, MySQL, MongoDB, SQLite, Prisma. AI: LLM APIs, prompt and tool design, coding agents. Infrastructure: Docker, Swarm, Traefik, Cloudflare, Linux, CI/CD." width="100%">
+<img src="bp2-stack.svg" alt="Schedule of tools. Languages: Python, TypeScript, JavaScript, Go, SQL. Frontend: React, SvelteKit, Next.js, Vite, Tauri. Backend: FastAPI, Django, Node.js, Fiber, tRPC. Data: PostgreSQL, MySQL, MongoDB, SQLite, Prisma. AI: LLM APIs, prompt and tool design, coding agents. Infrastructure: Docker, Swarm, Traefik, Cloudflare, Linux, CI/CD." width="100%">
 
 ## How I work
 
-<img src="bp-process.svg" alt="How I work, in five stages: brief, draft, build, release, maintain." width="100%">
+<img src="bp2-process.svg" alt="How I work, in five stages: brief, draft, build, release, maintain." width="100%">
 
-<img src="bp-divider.svg" alt="" width="100%">
+<img src="bp2-divider.svg" alt="" width="100%">
 
 ## Get in touch
 
-<a href="https://ethanpereira3.github.io/personal-site/"><img src="bp-contact.svg" alt="Contact block. Portfolio: ethanpereira3.github.io/personal-site. Code: github.com/EthanPereira3. Role: full-stack developer at Advanced Fluro." width="100%"></a>
+<a href="https://ethanpereira3.github.io/personal-site/"><img src="bp2-contact.svg" alt="Contact block. Portfolio: ethanpereira3.github.io/personal-site. Code: github.com/EthanPereira3. Role: full-stack developer at Advanced Fluro." width="100%"></a>
